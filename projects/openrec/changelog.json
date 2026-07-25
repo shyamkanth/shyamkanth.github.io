@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "extension_id": "com.openrec.screenrecorder",
+  "latest_version": "1.0.2",
+  "releases": [
+    {
+      "version": "1.0.2",
+      "release_date": "2026-07-22",
+      "title": "Navigation & Responsiveness Fixes",
+      "highlights": [
+        "Quicker navigation from a finished recording back into the app",
+        "Fixed layout issues on short, narrow, or zoomed-in screens"
+      ],
+      "changes": {
+        "added": [
+          "\"Go to Dashboard\" and \"View all recordings\" buttons on the recording-complete screen"
+        ],
+        "changed": [
+          "Replaced the \"Record again\" button on the recording-complete screen with the new dashboard/recordings shortcuts",
+          "Recording-complete screen content is now centered vertically instead of sitting at the top with empty space below",
+          "Recording detail info chips (Duration, File size, Capture, Audio, Quality) now wrap onto a new line instead of squeezing when the window is narrow or heavily zoomed in",
+          "Video player controls (playback, skip, volume, time) now wrap onto a second row instead of overflowing the player at narrow widths"
+        ],
+        "fixed": [
+          "Sidebar navigation getting cut off with no way to scroll when the window was short or the browser was zoomed out",
+          "Video player controls being clipped at the edge of the player on narrow screens"
+        ]
+      }
+    },
+    {
+      "version": "1.0.1",
+      "release_date": "2026-07-20",
+      "title": "Naming Update",
+      "highlights": [
+        "Renamed the extension to better communicate its core value"
+      ],
+      "changes": {
+        "changed": [
+          "Extension name updated to \"OpenRec - Free Screen Recorder (No Watermark & Time Limit)\" in the Chrome Web Store listing"
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
+      "release_date": "2026-07-15",
+      "title": "Initial Release",
+      "highlights": [
+        "First public release of OpenRec, a free, 100% local screen recorder",
+        "No accounts, no cloud, no watermark, and no time limit on recordings"
+      ],
+      "changes": {
+        "added": [
+          "Screen, tab, and window capture with optional system audio",
+          "Microphone recording and webcam overlay bubble with customizable shape, size, and border",
+          "Live recording preview with pause/resume and timer",
+          "Trim tool to cut the start or end of a recording before saving",
+          "Export recordings as GIF",
+          "My Recordings library with Favourites and Bin (soft delete)",
+          "Local backup and restore of recordings and preferences",
+          "Data & Privacy tab with a local storage usage meter",
+          "Light and dark theme support with customizable accent color",
+          "FAQ and Developer's Note tabs"
+        ]
+      }
+    }
+  ]
+}
