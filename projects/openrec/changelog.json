@@ -1,23 +1,29 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "extension_id": "com.openrec.screenrecorder",
-  "latest_version": "1.0.3",
+  "latest_version": "1.1.0",
   "releases": [
     {
-      "version": "1.0.3",
+      "version": "1.1.0",
       "release_date": "2026-07-25",
       "title": "In-App Update Notifications",
       "highlights": [
         "OpenRec now tells you right inside the app when a new version is available",
+        "Rename a recording right from its card, or right after you finish recording",
         "Minor bug fixes and stability improvements"
       ],
       "changes": {
         "added": [
-          "In-app update notifications: OpenRec checks for new versions and shows what's new, with a one-click \"Update now\""
+          "In-app update notifications: OpenRec checks for new versions and shows what's new, with a one-click \"Update now\"",
+          "Changelog tab in the Support section, listing every release's highlights and changes",
+          "Rename button on each recording card in My Recordings and Favourites - no need to open the recording first",
+          "Name field on the recording-complete screen to name a recording right after it finishes"
         ],
-        "fixed": [
-          "Minor bug fixes and stability improvements"
-        ]
+        "changed": [
+          "\"Go to Dashboard\" button on the recording-complete screen renamed to \"Go to Home\"",
+          "Rename fields now show the recording's current name (or its default \"Recording — date\" name) instead of starting blank"
+        ],
+        "fixed": ["Minor bug fixes and stability improvements"]
       }
     },
     {
