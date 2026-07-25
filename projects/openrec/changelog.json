@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "extension_id": "com.openrec.screenrecorder",
-  "latest_version": "1.0.2",
+  "latest_version": "1.0.3",
   "releases": [
     {
       "version": "1.0.2",
