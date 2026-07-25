@@ -4,6 +4,23 @@
   "latest_version": "1.0.3",
   "releases": [
     {
+      "version": "1.0.3",
+      "release_date": "2026-07-25",
+      "title": "In-App Update Notifications",
+      "highlights": [
+        "OpenRec now tells you right inside the app when a new version is available",
+        "Minor bug fixes and stability improvements"
+      ],
+      "changes": {
+        "added": [
+          "In-app update notifications: OpenRec checks for new versions and shows what's new, with a one-click \"Update now\""
+        ],
+        "fixed": [
+          "Minor bug fixes and stability improvements"
+        ]
+      }
+    },
+    {
       "version": "1.0.2",
       "release_date": "2026-07-22",
       "title": "Navigation & Responsiveness Fixes",
