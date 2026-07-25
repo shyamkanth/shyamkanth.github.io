@@ -9,21 +9,29 @@
       "title": "In-App Update Notifications",
       "highlights": [
         "OpenRec now tells you right inside the app when a new version is available",
+        "Recordings are no longer limited to a small storage cap, and are protected if a save ever fails",
         "Rename a recording right from its card, or right after you finish recording",
-        "Minor bug fixes and stability improvements"
+        "New Duration and File size filters, plus a \"No timer\" recording option"
       ],
       "changes": {
         "added": [
           "In-app update notifications: OpenRec checks for new versions and shows what's new, with a one-click \"Update now\"",
           "Changelog tab in the Support section, listing every release's highlights and changes",
           "Rename button on each recording card in My Recordings and Favourites - no need to open the recording first",
-          "Name field on the recording-complete screen to name a recording right after it finishes"
+          "Name field on the recording-complete screen to name a recording right after it finishes",
+          "Duration and File size filters in My Recordings and Favourites, alongside the existing date range filter",
+          "\"No timer\" option for the pre-recording countdown, alongside 3, 5, and 10 seconds",
+          "A clear warning and confirmation prompt if a recording can't be saved automatically, so it can't be lost by accidentally navigating away before downloading it"
         ],
         "changed": [
           "\"Go to Dashboard\" button on the recording-complete screen renamed to \"Go to Home\"",
-          "Rename fields now show the recording's current name (or its default \"Recording — date\" name) instead of starting blank"
+          "Rename fields now show the recording's current name (or its default \"Recording — date\" name) instead of starting blank",
+          "Recordings are no longer capped by a small storage quota - OpenRec can now use as much local disk space as it needs",
+          "\"No timer\" is now the default for new recordings instead of a 3-second countdown"
         ],
-        "fixed": ["Minor bug fixes and stability improvements"]
+        "fixed": [
+          "Recordings (especially long or high-quality ones) could fail to save automatically once storage ran low, with no clear warning that it happened"
+        ]
       }
     },
     {
