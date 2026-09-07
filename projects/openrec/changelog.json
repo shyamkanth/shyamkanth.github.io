@@ -1,8 +1,42 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "extension_id": "com.openrec.screenrecorder",
-  "latest_version": "1.1.0",
+  "latest_version": "2.0.0",
   "releases": [
+    {
+      "version": "2.0.0",
+      "release_date": "2026-09-07",
+      "title": "Multiple Orientations & Reaction Video",
+      "highlights": [
+        "Record in portrait (9:16) mode for Shorts, Reels, and TikTok — with letterbox or scale-to-fit options",
+        "New Reaction Video mode: camera fills the frame with a live screen overlay, or flip it so screen is primary",
+        "Screen overlay in reaction mode now renders as a proper 16:9 frame instead of a cropped circle or square",
+        "Overlay size goes up to 50% of the canvas width, with smarter edge-clamping that grows inward"
+      ],
+      "changes": {
+        "added": [
+          "Portrait (9:16) output orientation for Shorts, Reels, TikTok, and other vertical-format platforms",
+          "Fit to Centre screen mode in 9:16: screen content letterboxed in the middle of the portrait canvas",
+          "Scale to Fit screen mode in 9:16: drag a 9:16 crop frame over your screen to fill the portrait canvas",
+          "Reaction Video capture mode: camera as primary with a draggable screen overlay, or screen as primary with a camera bubble",
+          "Screen-primary and Camera-primary layout options in Reaction mode",
+          "Screen overlay in Reaction mode renders as a native 16:9 rectangle so all screen content stays visible",
+          "Basic and Advanced input mode toggle that resets selections to defaults when switching",
+          "Orientation, Screen Fit, and Reaction Layout preferences are now saved and restored across sessions"
+        ],
+        "changed": [
+          "Bubble size slider range extended from 10–30 to 10–50, with a higher default of 25",
+          "Bubble position is now re-clamped automatically when size changes or when switching orientation/mode, so the overlay always stays fully on-screen",
+          "Screen content in screen-camera mode is drawn without cover-cropping, ensuring the full screen is always captured regardless of display aspect ratio"
+        ],
+        "fixed": [
+          "Screen recording with camera overlay cropped edges of the screen on non-16:9 displays due to incorrect cover-fit scaling",
+          "Camera-only recording in 9:16 fit-center mode was drawn into a small letterbox band instead of filling the portrait canvas",
+          "Camera bubble could appear over the black letterbox bars instead of over the screen content in 9:16 fit-center mode",
+          "Overlay bubble could overflow the canvas edge after switching orientation or screen-fit mode without re-clamping the saved position"
+        ]
+      }
+    },
     {
       "version": "1.1.0",
       "release_date": "2026-07-25",
