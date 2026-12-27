@@ -252,15 +252,25 @@ const funProjects = [
 
 const experienceData = [
   {
+    role: "Associate Software Engineer",
+    company: "Daffodil Software Pvt. Ltd.",
+    startDate: "2026-11-01",
+    endDate: null,
+    period: "NOV 2026 — PRESENT",
+    description:"Building a production-grade Android payment-gateway SDK supporting multiple rails from a single integration. Designed a backend-driven, themeable checkout with RSA card encryption, 3-D Secure and resilient status polling using Jetpack Compose and Clean Architecture.",
+    icon: "check",
+    isActive: true,
+  },
+  {
     role: "Junior Associate Software Engineer",
     company: "Daffodil Software Pvt. Ltd.",
     startDate: "2024-07-01",
-    endDate: null,
-    period: "JULY 2024 — PRESENT",
+    endDate: "2026-10-31",
+    period: "JULY 2024 — OCT 2026",
     description:
       "Contributing to high-impact Android application serving 100+ million users. Led comprehensive UI overhaul with Material Design, optimized user flows with Kotlin Coroutines and Jetpack Compose.",
-    icon: "check",
-    isActive: true,
+    icon: "history",
+    isActive: false,
   },
   {
     role: "Android Development Intern",
